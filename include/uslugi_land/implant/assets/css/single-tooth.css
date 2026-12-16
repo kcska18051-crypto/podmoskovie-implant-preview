@@ -25,13 +25,13 @@
     height: auto;
     border-radius: 18px;
 }
-#single-tooth ol {
+:is(#single-tooth, #immediate-implant) ol {
     list-style: none;
     padding: 0;
     margin: 22px 0;
     counter-reset: stage;
 }
-#single-tooth ol li {
+:is(#single-tooth, #immediate-implant) ol li {
     display: grid;
     grid-template-columns: 32px 1fr;
     gap: 14px;
@@ -39,7 +39,7 @@
     margin: 0 0 12px;
     padding: 0;
 }
-#single-tooth ol li::before {
+:is(#single-tooth, #immediate-implant) ol li::before {
     position: static;
     width: 30px;
     height: 30px;
@@ -53,12 +53,26 @@
     text-align: center;
 }
 .single-tooth strong { font-weight: 600; }
-.single-tooth a.implant-btn { margin-top: 20px; }
+.single-tooth .implant-btn { margin-top: 20px; }
 #implant-cost { scroll-margin-top: 90px; }
 @media (max-width: 900px) {
     .single-tooth .wrapper { grid-template-columns: 100%; }
     .single-tooth img { grid-area: auto; max-width: 440px; justify-self: center; margin-top: 20px; }
     .single-tooth h2 { font-size: 30px; }
     .single-tooth { font-size: 15px; }
-    .single-tooth a.implant-btn { gap: 12px; padding: 14px 19px; font-size: 15px; }
+    .single-tooth .implant-btn { gap: 12px; padding: 14px 19px; font-size: 15px; }
+}
+
+.single-tooth--immediate {
+    background: linear-gradient(255deg, #f5fafb, #e6f7f8);
+    border-top: 1px solid #d6edef;
+}
+.ih-picker a.ih-immediate { color: #107e89; text-decoration: none; }
+.ih-picker a.ih-immediate:hover { text-decoration: underline; }
+@media (min-width: 901px) {
+    .single-tooth--immediate .wrapper { grid-template-columns: minmax(0, 1fr) minmax(0, 1.25fr); }
+    .single-tooth--immediate img { grid-column: 1; }
+}
+@media (max-width: 420px) {
+    .single-tooth--immediate h2 { font-size: clamp(25px, 7.5vw, 30px); }
 }
