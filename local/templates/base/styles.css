@@ -1,0 +1,349 @@
+--color-primary: #1fbbc7;
+a {
+    color: #1fbbc7;
+}
+
+.doctors-slider__item img.img-circle {
+    overflow: hidden;
+    max-height: 150px;
+    object-fit: cover;
+    object-position: top;
+}
+
+.layout {
+    position: relative;
+}
+
+.floors__touch-notify {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.5);
+    opacity: 0;
+    z-index: 1;
+    pointer-events: none;
+    color: #fff;
+    font-size: 5.866666666666666vw;
+    text-align: center;
+    line-height: 1.45;
+    transition-duration: 0.3s;
+    transition-delay: 0.8s;
+}
+
+.floors__touch-notify--active {
+    opacity: 1;
+    transition-delay: 0.2s;
+}
+
+.floors__touch-notify p {
+    position: absolute;
+    width: 100%;
+    top: 50%;
+    transform: translateY(-50%);
+}
+
+@media (max-width: 991px) {
+    .floors__wrapper {
+        min-height: 500px;
+    }
+}
+
+.index-years {
+    position: relative;
+    z-index: 1;
+}
+
+@media (min-width: 1200px) {
+    .index-years {
+        margin-top: -15%;
+    }
+}
+
+.footer-text__content {
+    height: 0;
+    box-sizing: border-box;
+    overflow: hidden;
+}
+
+.footer-text__content::after {
+    content: "";
+    display: block;
+    height: 40px;
+    width: 100%;
+}
+
+.footer-text__button {
+    margin: 0 auto 1rem;
+    background: none;
+    border: 0;
+    display: block;
+    outline: none;
+    opacity: 0.3;
+    transition: 0.3s ease;
+    cursor: pointer;
+}
+.footer-text__button:hover {
+    opacity: 1;
+}
+
+.footer-text__button svg {
+    transition: transform 0.5s ease;
+}
+
+.footer-text__button.opened {
+    opacity: 1;
+}
+.footer-text__button.opened svg {
+    transform: rotateZ(-180deg);
+}
+
+.children-hero__content .rondoflex-btn {
+    font-size: 1.5rem;
+    font-weight: 500;
+    max-width: 450px;
+    line-height: calc(1em + 10px);
+}
+.footer__sc {
+    display: flex;
+    flex-wrap: wrap;
+}
+.footer__sc > * {
+    margin-right: 10px;
+}
+
+.bx-vw-yt-player {
+    --player-btn-bg: rgba(0, 150, 170, 0.5);
+    --player-play-hover: var(--color-primary);
+    --player-btn-bg-hover: var(--color-primary);
+    --player-btn-bg-load: var(--color-primary);
+    --player-play-color: #fff;
+    --player-icon-size: 70px;
+}
+
+.bx-vw-yt-player__play svg {
+    box-shadow:
+        0 0 0 16px rgb(0 150 170 / 30%),
+        0 0 0 8px rgb(0 150 170 / 30%);
+    transition-duration: 0.1s;
+}
+
+@media screen and (max-width: 979px) /* Tablet */ {
+    header.header.header--inversed.header--over {
+        position: unset !important;
+    }
+}
+
+.whatsapp-button {
+    position: fixed;
+    right: 0px;
+    /*bottom: 0px;*/
+    bottom: 100px;
+    transform: translate(-50%, -50%);
+    background: #25d366; /*цвет кнопки*/
+    border-radius: 50%;
+    width: 55px; /*ширина кнопки*/
+    height: 55px; /*высота кнопки*/
+    color: #fff;
+    text-align: center;
+    line-height: 53px; /*центровка иконки в кнопке*/
+    font-size: 35px; /*размер иконки*/
+    z-index: 9999;
+}
+.whatsapp-button a {
+    color: #fff;
+}
+.whatsapp-button:before,
+.whatsapp-button:after {
+    content: " ";
+    display: block;
+    position: absolute;
+    border: 50%;
+    border: 1px solid #25d366; /*цвет анимированных волн от кнопки*/
+    left: -20px;
+    right: -20px;
+    top: -20px;
+    bottom: -20px;
+    border-radius: 50%;
+    animation: animate 1.5s linear infinite;
+    opacity: 0;
+    backface-visibility: hidden;
+}
+
+.whatsapp-button:after {
+    animation-delay: 0.5s;
+}
+
+@media (max-width: 800px) {
+    .whatsapp-button {
+        bottom: 0px; /*отступ кнопки снизу от экрана*/
+        left: 70px; /*отступ кнопки слева от экрана(right - справа)*/
+    }
+}
+
+@keyframes animate {
+    0% {
+        transform: scale(0.5);
+        opacity: 0;
+    }
+    50% {
+        opacity: 1;
+    }
+    100% {
+        transform: scale(1.2);
+        opacity: 0;
+    }
+}
+
+.viber-button {
+    position: fixed;
+    right: 0px;
+    bottom: 0px;
+    transform: translate(-50%, -50%);
+    background: #be4bdb; /*цвет кнопки*/
+    border-radius: 50%;
+    width: 55px; /*ширина кнопки*/
+    height: 55px; /*высота кнопки*/
+    color: #fff;
+    text-align: center;
+    line-height: 53px; /*центровка иконки в кнопке*/
+    font-size: 35px; /*размер иконки*/
+    z-index: 9999;
+}
+.viber-button a {
+    color: #fff;
+}
+
+.viber-button:before,
+.viber-button:after {
+    content: " ";
+    display: block;
+    position: absolute;
+    border: 50%;
+    border: 1px solid #be4bdb; /*цвет анимированных волн от кнопки*/
+    left: -20px;
+    right: -20px;
+    top: -20px;
+    bottom: -20px;
+    border-radius: 50%;
+    animation: animate 1.5s linear infinite;
+    opacity: 0;
+    backface-visibility: hidden;
+}
+
+.viber-button:after {
+    animation-delay: 0.5s;
+}
+
+@media (max-width: 800px) {
+    .viber-button {
+        bottom: 0px;
+        left: 190px; /*отступ кнопки слева от экрана(right - справа)*/
+    }
+}
+
+.header {
+    background-color: white !important;
+    padding: 20px 0 !important;
+}
+.header__logo1 {
+    align-self: center !important;
+    width: 500px;
+    padding-left: 40px;
+}
+.header__menu {
+    align-self: center !important;
+    margin-top: 0 !important;
+    padding-left: 30px !important;
+}
+.header__contacts {
+    align-self: center !important;
+}
+.header-menu__item u {
+    border: none;
+    color: #22bbc7;
+}
+.hidden-md-down {
+    margin: 0 !important;
+}
+html {
+    color: #57585a !important;
+    font-family: "Montserrat", sans-serif !important;
+}
+
+.link-black {
+    color: #57585a !important;
+}
+.hero__row--service {
+    padding-top: 150px !important;
+}
+.waysite {
+    padding-top: 30px !important;
+}
+
+@media (max-width: 1199px) {
+    .header__logo1 {
+        padding-left: 20px;
+        width: 393px;
+        padding-bottom: 10px;
+    }
+}
+@media (max-width: 600px) {
+    .header__logo1 {
+        padding-left: 10px;
+        width: 250px;
+        padding-bottom: 10px;
+    }
+    .header__contacts {
+        padding-bottom: 21px;
+    }
+}
+@media (max-width: 420px) {
+    .header__logo1 {
+        width: 230px;
+    }
+}
+
+.button.turquoise {
+    background-color: #1fbbc7;
+}
+.person__register {
+    display: flex;
+    justify-content: space-between;
+}
+.person__whatsapp-button {
+    background: url(./whatsapp.svg);
+    width: 45px;
+    height: 45px;
+    display: inline-block;
+    background-size: contain;
+    background-repeat: no-repeat;
+    border: none;
+    margin-left: 5px;
+}
+
+/*Оформление контактов 02.09.2025*/
+.transport-info {
+    display: grid;
+    grid-template-columns: 67% 33%;
+}
+.address-info {
+    max-width: 100% !important;
+}
+.clip-item {
+    margin-bottom: 0;
+    margin-top: 50px;
+}
+@media (max-width: 767px) {
+    .transport-info {
+        display: flex;
+        flex-direction: column;
+    }
+    .clip-item {
+        margin-left: -30px;
+    }
+}
+.mrg-top {
+    margin-top: 20px !important;
+}

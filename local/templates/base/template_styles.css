@@ -1,0 +1,471 @@
+a {
+    color: #1fbbc7;
+}
+sub {
+    display: table-caption;
+}
+.department__bg {
+    object-fit: contain;
+    object-position: bottom center;
+}
+.card__doctor img {
+    max-width: 40px;
+}
+.card__spoiler-link.opened {
+    display: none;
+}
+
+@media (min-width: 1500px) {
+    .index-main-slider-v2__wrap {
+        padding-left: 40px !important;
+        padding-right: 40px !important;
+    }
+}
+
+@media (max-width: 575px) {
+    .index-main-slider-v2__wrap {
+        padding-left: 15px !important;
+        padding-right: 15px !important;
+    }
+}
+@media (min-width: 768px) and (max-width: 991px) {
+    .index-main-slider-v2__wrap {
+        padding-left: 25px !important;
+        padding-right: 25px !important;
+    }
+}
+@media (min-width: 992px) and (max-width: 1199px) {
+    .index-main-slider-v2__wrap {
+        padding-left: 30px !important;
+        padding-right: 30px !important;
+    }
+}
+@media (min-width: 1200px) and (max-width: 1499px) {
+    .wrapper {
+        padding-left: 40px !important;
+        padding-right: 40px !important;
+    }
+}
+.header__logo1 a {
+    max-width: 100%;
+}
+.header__logo1 svg {
+    vertical-align: bottom;
+    max-width: 100%;
+}
+
+/*кнопка тг*/
+.fab.fa-telegram {
+    margin-top: 9px;
+}
+
+.telegram-button {
+    position: fixed;
+    right: 0px;
+    /*bottom: 0px;*/
+    bottom: 100px;
+    transform: translate(-50%, -50%);
+    background: #24a1de; /*цвет кнопки*/
+    border-radius: 50%;
+    width: 55px; /*ширина кнопки*/
+    height: 55px; /*высота кнопки*/
+    color: #fff;
+    text-align: center;
+    line-height: 53px; /*центровка иконки в кнопке*/
+    font-size: 35px; /*размер иконки*/
+    z-index: 9999;
+}
+.telegram-button a {
+    color: #fff;
+}
+
+.telegram-button:before,
+.telegram-button:after {
+    content: " ";
+    display: block;
+    position: absolute;
+    border: 50%;
+    border: 1px solid #24a1de; /*цвет анимированных волн от кнопки*/
+    left: -20px;
+    right: -20px;
+    top: -20px;
+    bottom: -20px;
+    border-radius: 50%;
+    animation: animate 1.5s linear infinite;
+    opacity: 0;
+    backface-visibility: hidden;
+}
+
+.telegram-button:after {
+    animation-delay: 0.5s;
+}
+
+@media (max-width: 800px) {
+    .telegram-button {
+        bottom: 0px;
+        left: 190px; /*отступ кнопки слева от экрана(right - справа)*/
+    }
+}
+
+/**/
+
+/*противопоказания*/
+.footer-protivopokazaniya {
+    text-align: center;
+    font-weight: bold;
+    margin-top: 30px;
+    font-size: 22px;
+}
+
+@media (max-width: 800px) {
+    .footer-protivopokazaniya {
+        font-size: 14px;
+    }
+}
+
+@media (max-width: 500px) {
+    .footer-protivopokazaniya {
+        height: 130px;
+    }
+}
+
+/**/
+/* плашка куки */
+.cookie-banner {
+    position: fixed;
+    bottom: 10px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 90%;
+    max-width: 1200px;
+    background-color: #22bbc7;
+    border-radius: 15px;
+    padding: 15px 20px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+    z-index: 9999;
+    font-family: Arial, sans-serif;
+    display: none;
+    justify-content: center;
+}
+
+.cookie-content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+
+.cookie-text {
+    color: white;
+    font-size: 14px;
+    margin-bottom: 10px;
+}
+
+.cookie-btn {
+    background-color: white;
+    color: black;
+    border: none;
+    border-radius: 5px;
+    padding: 8px 20px;
+    font-size: 14px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.cookie-btn:hover {
+    background-color: #f0f0f0;
+}
+
+@media (max-width: 768px) {
+    .cookie-text {
+        font-size: 12px;
+    }
+
+    .cookie-btn {
+        padding: 6px 15px;
+        font-size: 12px;
+    }
+    /*.telegram-button, .whatsapp-button{*/
+    /*    z-index: 1;*/
+    /*}*/
+}
+@media (max-width: 500px) {
+    .cookie-banner {
+        bottom: 100px;
+    }
+}
+.cookie-banner a {
+    color: inherit;
+    text-decoration: none;
+    border-bottom: 1px solid currentColor;
+    padding-bottom: 1px;
+}
+/**/
+
+.certificate-slider__item {
+    width: auto !important;
+}
+/**/
+.certificates {
+    display: flex;
+    position: absolute;
+    right: 5%;
+    top: 50%;
+    gap: 20px;
+}
+.stats__item--all-on-4 .certificates .stats__illustration {
+    position: unset;
+}
+.bigger-illustration {
+    transform: scale(1.02);
+}
+@media (max-width: 739.98px) {
+    .certificates {
+        position: unset;
+    }
+}
+.telegram__button {
+    background: url(/podmoskovie-implant-preview/local/templates/base/telegram.svg);
+    width: 45px;
+    height: 45px;
+    display: inline-block;
+    background-size: contain;
+    background-repeat: no-repeat;
+    border: none;
+    margin-left: 5px;
+}
+.telegram__link {
+    text-decoration: none;
+    border: none;
+}
+
+/*Телеграм QR-код*/
+.qrCodeImg {
+    max-width: 440px;
+}
+#showQr {
+    cursor: pointer;
+}
+.qrPopUp .modal__container {
+    text-align: center;
+}
+@media (max-width: 768px) {
+    .qrCodePopUp {
+        min-width: 240px;
+    }
+    .qrCodeImg {
+        width: 100%;
+    }
+}
+/*кнопка макс*/
+
+.max-button {
+    position: fixed;
+    right: 0px;
+    bottom: 0px;
+    transform: translate(-50%, -50%);
+    background: #360eee; /*цвет кнопки*/
+    border-radius: 50%;
+    width: 60px; /*ширина кнопки*/
+    height: 60px; /*высота кнопки*/
+    color: #fff;
+    text-align: center;
+    line-height: 53px; /*центровка иконки в кнопке*/
+    font-size: 35px; /*размер иконки*/
+    z-index: 9999;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.max-icon {
+    width: 35px; /* размер иконки */
+    height: 35px;
+    background-image: url('/podmoskovie-implant-preview/upload/max-icon.png');
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+
+.max-button a {
+    color: #fff;
+}
+
+.max-button:before,
+.max-button:after {
+    content: " ";
+    display: block;
+    position: absolute;
+    border: 50%;
+    /* border: 1px solid #360eee; */
+    background: #360eee33;
+    /*цвет анимированных волн от кнопки*/
+    left: -30px;
+    right: -30px;
+    top: -30px;
+    bottom: -30px;
+    border-radius: 50%;
+    animation: animate-btn 3.2s ease-in-out 0s infinite normal none running;
+    opacity: 0;
+    backface-visibility: hidden;
+    z-index: -1;
+}
+
+@keyframes animate-btn {
+    0% {
+        transform: scale(0.5);
+        opacity: 0;
+    }
+
+    15% {
+        opacity: 1;    
+    }
+
+    60% {
+        opacity: 0;
+    }
+
+    80%, 95% {
+        transform: scale(1.3);
+        opacity: 0;
+    }
+
+    100% {
+        transform: scale(0.5);
+        opacity: 0;
+    }
+}
+
+/* .max-button:after {
+    animation-delay: 0.5s;
+} */
+
+@media (max-width: 800px) {
+    .max-button {
+        bottom: -10px;
+        left: 50px;
+        box-shadow: rgb(54 14 238 / 70%) 0 0 10px;
+        /*отступ кнопки слева от экрана(right - справа)*/
+    }
+
+    .max-button::before, .max-button::after {
+        animation: unset;
+    }
+}
+
+/**/
+
+
+
+.all-on-4-slider .swiper-slide {
+    width: 46%;
+    padding-right: 20px;
+}
+
+.all-on-4-slider .swiper-slide img {
+    border-radius: 20px;
+}
+
+.all-on-4-slider .swiper-button-prev::after,
+.all-on-4-slider .swiper-button-next::after {
+    color: #1fbbc7;
+    background: rgba(228, 247, 250, .8);
+    border-radius: 50%;
+}
+
+.all-on-4-slider .swiper-button-prev::after {
+    padding: 11px 25px 11px 20px;
+}
+
+.all-on-4-slider .swiper-button-next::after {
+    padding: 11px 20px 11px 25px;
+}
+
+.all-on-4-slider .swiper-button-prev {
+    left: 25px;
+}
+
+.all-on-4-slider .swiper-button-next {
+    right: 25px;
+}
+
+@media (max-width:1200px) {
+    .all-on-4-slider .swiper-slide {
+        /* width: 46%; */
+        padding-right: 0;
+    }
+
+    .all-on-4-slider .swiper-controls {
+        position: relative;
+        height: 100px;
+    }
+
+    .all-on-4-slider .swiper-button-prev {
+        left: 50%;
+        transform: translate(-150%);
+    }
+
+    .all-on-4-slider .swiper-button-next {
+        left: 50%;
+        transform: translate(150%);
+    }
+
+    .all-on-4-slider .swiper-button-prev::after,
+    .all-on-4-slider .swiper-button-next::after {
+        font-size: 30px;
+
+    }
+    .all-on-4-slider .swiper-button-prev::after {
+        padding: 10px 20px 10px 15px;
+    }
+
+    .all-on-4-slider .swiper-button-next::after {
+        padding: 10px 15px 10px 20px;
+    }
+
+}
+
+.contact-icons {
+    margin-top: 20px;
+    display: flex;
+}
+
+.contact-icons a:hover {
+    color: #1fbbc7;
+}
+
+.contact-icons .contact-telegram-button {
+    margin-right: 10px;
+}
+
+.contact-icons .contact-telegram-button .fab {
+    font-size: 50px;
+    margin-top: 0;
+}
+
+.contact-icons .max-icon {
+    width: 50px;
+    height: 50px;
+}
+
+.comagic-c-buttons__mobile-position {
+    bottom: 20px !important;
+}
+
+@media (max-width: 800px) {
+    .telegram-button {
+        bottom: 0px;
+        left: 190px;
+        /*отступ кнопки слева от экрана(right - справа)*/
+    }
+
+    .comagic-c-buttons__mobile-position {
+        /* right: 50% !important;
+        transform: translateX(50%); */
+        left: 20px !important;
+        top: unset !important;
+        width: 65px !important;
+        height: 65px !important;
+    }
+}
