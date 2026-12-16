@@ -41,15 +41,19 @@
 }
 :is(#single-tooth, #immediate-implant) ol li::before {
     position: static;
-    width: 30px;
-    height: 30px;
+    display: grid;
+    place-items: center;
+    box-sizing: border-box;
+    padding: 0;
+    width: 32px;
+    height: 32px;
     counter-increment: stage;
     content: counter(stage);
     color: #107e89;
     background: #fff;
     border: 1px solid #b6e4e7;
     border-radius: 50%;
-    font: 500 16px/30px Ubuntu, sans-serif;
+    font: 500 16px/1 Ubuntu, sans-serif;
     text-align: center;
 }
 .single-tooth strong { font-weight: 600; }
