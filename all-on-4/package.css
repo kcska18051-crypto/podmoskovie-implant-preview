@@ -1,0 +1,38 @@
+@font-face {
+    font-family: Ubuntu;
+    font-weight: 500;
+    font-display: swap;
+    src: url(../local/build/fonts/ubuntu-v15-latin_cyrillic-ext-500.5292e640.woff2) format("woff2");
+}
+.ao4-package {
+    padding: clamp(32px, 5vw, 72px) 5%;
+    background: linear-gradient(105deg, #f5fafb, #e6f7f8);
+    color: #565b5f;
+    font: 400 16px/1.6 Montserrat, sans-serif;
+}
+.ao4-inner {
+    display: grid;
+    max-width: 1260px;
+    margin: auto;
+    grid-template-columns: 1fr 1.15fr;
+    gap: clamp(22px, 5vw, 70px);
+    align-items: center;
+}
+.ao4-package :is(h1,h2) {
+    color: #56585a;
+    font: 500 clamp(29px, 3vw, 40px)/1.15 Ubuntu,sans-serif;
+    margin: 0 0 20px;
+}
+.ao4-package .ao4-label { font-size: 13px; font-weight: 600; letter-spacing: 1.4px; text-transform: uppercase; color: #107e89; }
+.ao4-package dl div { display: flex; flex-wrap: wrap; gap: 4px 16px; justify-content: space-between; align-items: baseline; border-bottom: 1px solid #b6e4e7; padding: 10px 0; }
+.ao4-package dt { font-weight: 600; }
+.ao4-package dd { margin: 0; color: #107e89; font: 500 clamp(20px, 2vw, 28px) Ubuntu,sans-serif; white-space: nowrap; }
+.ao4-included { background: white; padding: clamp(20px,3vw,40px); border: 1px solid #b6e4e7; border-radius: 18px; }
+.ao4-included h2 { font-size: 26px; }
+.ao4-included ul { padding-left: 20px; margin: 0; list-style: disc; }
+.ao4-included li + li { margin-top: 14px; }
+.ao4-included li::marker { color: #119eac; }
+@media (max-width: 900px) {
+    .ao4-inner { grid-template-columns: 100%; }
+    .ao4-package { font-size: 15px; }
+}
