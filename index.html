@@ -232,7 +232,8 @@
 <script defer src="/podmoskovie-implant-preview/include/uslugi_land/implant/assets/js/hero.js"></script>
 <link rel="stylesheet" href="/podmoskovie-implant-preview/include/uslugi_land/implant/assets/css/single-tooth.css?v=2"/>
 <link rel="stylesheet" href="/podmoskovie-implant-preview/include/uslugi_land/implant/assets/css/clinical.css"/>
-<link rel="stylesheet" href="/podmoskovie-implant-preview/include/uslugi_land/implant/assets/css/flow.css?v=3"/>
+<link rel="stylesheet" href="/podmoskovie-implant-preview/include/uslugi_land/implant/assets/css/flow.css?v=4"/>
+<script defer src="/podmoskovie-implant-preview/include/uslugi_land/implant/assets/js/team.js"></script>
 <script defer src="/podmoskovie-implant-preview/include/uslugi_land/implant/assets/js/clinical.js"></script>
 </head>
 <body class="page_secondary" itemscope="" itemtype="https://schema.org/WebPage">
@@ -730,6 +731,15 @@
 </div>
 <section class="ih-hero">
 <div class="wrapper">
+<aside class="cookie-banner" aria-label="Использование cookie">
+<div class="cookie-content">
+<details class="cookie-info">
+<summary>Используем cookie и Яндекс.Метрику</summary>
+<p class="cookie-text">Мы используем файлы Куки (cookie), аналитические и метрические системы Яндекс.Метрика для улучшения работы сайта. Продолжая использовать сайт, вы соглашаетесь с <a href="https://www.mc-podmoskovie.ru/policy/" target="_blank">Политикой конфиденциальности</a> и <a href="https://www.mc-podmoskovie.ru/upload/iblock/3b1/lxvim629l18wbpdlkvx025ks8g39gh2w.pdf" target="_blank">Политикой Куки (cookie)</a></p>
+</details>
+<button class="cookie-btn" type="button">Принять</button>
+</div>
+</aside>
 <!--        <nav class="waysite " itemscope itemtype="https://schema.org/BreadcrumbList">
     <div class="waysite__item" itemprop="itemListElement" itemscope itemtype="https://schema.org/ListItem">
         <a href="/" itemprop="item" class="waysite__home link-primary"><svg width="14" height="13" xmlns="http://www.w3.org/2000/svg"><path d="M13.48 3.694L7.558.14a1.187 1.187 0 00-1.12 0L.513 3.694C.187 3.928 0 4.255 0 4.63v7.295C0 12.531.466 13 1.073 13h3.405V8.417a2.512 2.512 0 012.519-2.525c1.4 0 2.519 1.122 2.519 2.525V13h3.405c.607 0 1.073-.468 1.073-1.075V4.628c.047-.374-.187-.7-.513-.935z"/></svg>
@@ -853,7 +863,7 @@
 <p>Neodent — от 38 000 ₽, Nobel Biocare — от 58 000 ₽ за хирургический этап. Коронка Neodent — от 45 000 ₽, Nobel — от 55 000 ₽, отдельно.</p>
 </details>
 <button class="implant-btn implant-cost__btn" data-micromodal-trigger="modal-consult" type="button">
-                        Рассчитать моё лечение <span aria-hidden="true">→</span>
+                        Получить план лечения <span aria-hidden="true">→</span>
 </button>
 </div>
 </article>
@@ -877,7 +887,7 @@
 <p>Количество опор и протяжённость протеза определяют хирурги и ортопед после диагностики. Стоимость указана за один имплантат, а не за весь мост.</p>
 </details>
 <button class="implant-btn implant-cost__btn" data-micromodal-trigger="modal-consult" type="button">
-                        Рассчитать моё лечение <span aria-hidden="true">→</span>
+                        Получить план лечения <span aria-hidden="true">→</span>
 </button>
 </div>
 </article>
@@ -897,7 +907,7 @@
 <p><a href="all-on-4/#surgical-stage">Состав этапа и цены по системам имплантатов →</a></p>
 </details>
 <button class="implant-btn implant-cost__btn" data-micromodal-trigger="modal-consult" type="button">
-                        Рассчитать моё лечение <span aria-hidden="true">→</span>
+                        Получить план лечения <span aria-hidden="true">→</span>
 </button>
 </div>
 </article>
@@ -1169,7 +1179,14 @@
 </div>
 </section>
 <section class="implant-team">
-<div class="wrapper"><h2>Врачи клиники</h2></div>
+<div class="wrapper team-heading">
+<h2>Врачи клиники</h2>
+<div class="team-controls" role="group" aria-label="Переключение врачей" hidden>
+<button type="button" aria-label="Предыдущий врач" aria-controls="team-list">←</button>
+<span aria-live="polite" aria-atomic="true"></span>
+<button type="button" aria-label="Следующий врач" aria-controls="team-list">→</button>
+</div>
+</div>
 <script type="application/ld+json">
 {
     "@context": "https://schema.org",
@@ -1268,7 +1285,7 @@
 </div>
 </div>
 <div class="doctors-slider__wrapper mt-md swiper-container">
-<div class="doctors-slider__list swiper-wrapper row">
+<div id="team-list" class="doctors-slider__list swiper-wrapper row">
 <div class="col-lg-4 col-xl-3 swiper-slide" id="bx_651765591_46">
 <div class="doctor-item text-center">
 <a class="doctor-item__link" href="https://www.mc-podmoskovie.ru/doctors/ortopedicheskoe-otdelenie/ekaterina-sergeevna-arifulina/">
@@ -1331,10 +1348,6 @@
 </div>
 </div>
 <div class="doctors-slider__scrollbar"></div>
-<!--                <button class="doctors-slider__arrow doctors-slider__arrow--left arrow arrow--thin arrow--left">-->
-<!-- --> <!--                </button>-->
-<!--                <button class="doctors-slider__arrow doctors-slider__arrow--right arrow arrow--thin arrow--right">-->
-<!-- --> <!--                </button>-->
 </div>
 </div>
 </div>
@@ -3079,12 +3092,6 @@ Alpha-Bio Tec
 </div>
 </div>
 <!--Куки-->
-<div class="cookie-banner">
-<div class="cookie-content">
-<p class="cookie-text">Мы используем файлы Куки (cookie), аналитические и метрические системы Яндекс.Метрика для улучшения работы сайта. Продолжая использовать сайт, вы соглашаетесь с <a href="https://www.mc-podmoskovie.ru/policy/" target="_blank">Политикой конфиденциальности</a> и <a href="https://www.mc-podmoskovie.ru/upload/iblock/3b1/lxvim629l18wbpdlkvx025ks8g39gh2w.pdf" target="_blank">Политикой Куки (cookie)</a></p>
-<button class="cookie-btn">Принять</button>
-</div>
-</div>
 <!--popup с qr-кодом -->
 <div aria-hidden="true" class="modal modal--default micromodal-slide qrPopUp" id="qrCode">
 <div class="modal__overlay" data-micromodal-close="">

@@ -144,3 +144,94 @@
     .content .implant-consult__copy { align-self: center; }
 }
 .content .implant-consult + .wrapper .form-block-doctor { margin-top: 0; }
+
+/* Inline notice stays clear of the price, links and booking button. */
+.ih-hero .cookie-banner {
+    position: static;
+    transform: none;
+    width: 100%;
+    max-width: none;
+    margin: 0 0 20px;
+    padding: 10px 14px;
+    background: #edf9fa;
+    color: #394f53;
+    box-shadow: none;
+    border: 1px solid #cce9eb;
+    border-radius: 14px;
+    box-sizing: border-box;
+}
+.ih-hero .cookie-content {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+    gap: 10px;
+    text-align: left;
+}
+.cookie-info { font: 500 14px/1.4 Montserrat,sans-serif; }
+.cookie-info summary { cursor: pointer; color: #006978; }
+.cookie-info summary { list-style: disclosure-closed; list-style-position: inside; }
+.cookie-info[open] summary { list-style-type: disclosure-open; }
+.cookie-info .cookie-text {
+    font: inherit;
+    color: inherit;
+    text-align: left;
+    margin: 10px 0 0;
+}
+.cookie-info .cookie-text a { color: #006978; text-decoration: underline; }
+.ih-hero .cookie-btn {
+    background: #007d89;
+    color: white;
+    border-radius: 24px;
+    margin: 0;
+    min-height: 44px;
+    padding: 8px 16px;
+    font: 600 14px/1.3 Montserrat,sans-serif;
+    flex: none;
+}
+.ih-hero .cookie-btn:hover { background: #006573; }
+.team-controls { display: none; }
+@media (max-width: 767px) {
+    .content .ih-hero { padding-top: 14px; }
+    .content .ih-hero:has(.cookie-banner[style*="flex"]) .ih-visual img { height: clamp(108px, 30vw, 160px); }
+    .main .floating-call { display: none !important; }
+    .ih-hero .cookie-banner { padding: 8px 10px; margin-bottom: 16px; }
+    .ih-hero .cookie-btn { padding-inline: 12px; }
+    .cookie-info { font-size: 13px; }
+    .cookie-info[open] .cookie-text { font-size: 14px; }
+    .ih-hero .cookie-content:has(details[open]) { flex-wrap: wrap; }
+    .ih-hero .cookie-content:has(details[open]) .cookie-btn { margin-left: auto; }
+    .content .ih-picker .ih-note, .content .implant-cost__footnote,
+    .content .implant-cost__unit, .content .implant-consult__ct,
+    .content .implant-consult__call, .content .steps__note {
+        font-size: 15px;
+        line-height: 1.45;
+    }
+    .content .ih-stats .ih-highlights p, .content .implant-benefit-tag { font-size: 14px; line-height: 1.4; }
+    .content .ih-choice { font-size: 14px; text-align: center; }
+    .content .ih-choice span { white-space: normal; }
+    .content .implant-cost__btn { font-size: 15px; padding-inline: 10px; gap: 6px; }
+}
+@media (max-width: 991px) {
+    .team-heading { display: flex; align-items: center; flex-wrap: wrap; gap: 12px; justify-content: space-between; }
+    .content .implant-team .team-heading h2 { margin: 0; }
+    .team-controls:not([hidden]) { display: flex; align-items: center; gap: 10px; }
+    .team-controls button {
+        display: grid;
+        place-items: center;
+        width: 44px;
+        height: 44px;
+        border: 1px solid #94d4da;
+        border-radius: 50%;
+        background: white;
+        color: #007784;
+        cursor: pointer;
+        font: 500 24px/1 Ubuntu,sans-serif;
+    }
+    .team-controls button:disabled { opacity: .42; cursor: default; }
+    .team-controls span { font: 500 16px/1.4 Ubuntu,sans-serif; color: #43585b; }
+    .implant-team .doctors-slider__wrapper { overflow: hidden; }
+    .implant-team .doctors-slider__list.row { margin-inline: 0; }
+    .implant-team .doctors-slider__list .swiper-slide { width: 100%; max-width: 100%; padding-inline: 0; }
+}
