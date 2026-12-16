@@ -1,0 +1,114 @@
+.clinical {
+    scroll-margin-top: 100px;
+    padding: clamp(36px,5vw,76px) 0;
+    background: white;
+    color: #565b5f;
+    font: 400 16px/1.55 Montserrat,Roboto,sans-serif;
+}
+.clinical * { box-sizing: border-box; }
+.clinical h2, .clinical h3 { color: #56585a; font: 500 clamp(30px,3vw,40px)/1.15 Ubuntu,sans-serif; margin: 0 0 12px; }
+.clinical h3 { font-size: clamp(22px,1.9vw,28px); }
+.clinical p { margin: 0; }
+.clinical-grid { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 24px; margin: 28px 0; }
+.clinical-card {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    padding: 15px;
+    border: 1px solid #b6e4e7;
+    border-radius: 18px;
+}
+.clinical-compare {
+    --before: 50%;
+    position: relative;
+    aspect-ratio: 2 / 1;
+    overflow: hidden;
+    border-radius: 11px;
+    background: #edf8fa;
+    isolation: isolate;
+    user-select: none;
+}
+.clinical-compare img {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    pointer-events: none;
+}
+.clinical-compare img:nth-child(2) { clip-path: inset(0 calc(100% - var(--before)) 0 0); }
+.clinical-compare input[type=range] {
+    position: absolute;
+    inset: 0;
+    margin: 0;
+    padding: 0;
+    width: 100%;
+    height: 100%;
+    opacity: 0;
+    z-index: 2;
+    cursor: ew-resize;
+    touch-action: pan-y;
+}
+.clinical-grip {
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    left: var(--before);
+    width: 3px;
+    transform: translateX(-50%);
+    background: white;
+    pointer-events: none;
+    display: grid;
+    place-content: end center;
+    padding-bottom: 7%;
+}
+.clinical-grip svg {
+    color: white;
+    background: #0b9ba9;
+    width: 46px;
+    height: 46px;
+    padding: 5px;
+    border: 3px solid white;
+    border-radius: 50%;
+    box-shadow: 0 2px 8px #00262c40;
+}
+.clinical-compare:focus-within { outline: 3px solid #107e89; outline-offset: 3px; }
+.clinical-compare button {
+    position: absolute;
+    z-index: 3;
+    top: 12px;
+    left: 12px;
+    color: #106573;
+    background: white;
+    padding: 6px 14px;
+    border: 0;
+    border-radius: 8px;
+    font: 600 15px/1.4 Montserrat,Roboto,sans-serif;
+    cursor: pointer;
+}
+.clinical-compare button:last-child { left: auto; right: 12px; }
+.clinical-compare button[aria-pressed=true] { background: #107e89; color: white; }
+.clinical-text { margin: 0 10px; }
+.clinical p.clinical-tag { color: #107e89; font-weight: 600; margin-bottom: 6px; }
+.clinical-footer, .clinical-actions { display: flex; align-items: center; flex-wrap: wrap; gap: 12px 26px; }
+.clinical-footer {
+    margin: auto 10px 5px;
+    padding-top: 18px;
+    border-top: 1px solid #cce7e9;
+    font-size: 14px;
+    font-weight: 500;
+    justify-content: space-between;
+}
+.clinical a { color: #107e89; font-weight: 600; text-decoration: none; }
+.clinical a:hover { text-decoration: underline; }
+@media (max-width: 900px) {
+    .clinical-grid { grid-template-columns: 100%; }
+    .clinical { font-size: 15px; }
+    .clinical-card { padding: 10px; gap: 16px; }
+    .clinical-text, .clinical-footer { margin-inline: 5px; }
+    .clinical-actions { justify-content: center; gap: 20px; }
+    .clinical-actions .implant-btn { padding: 15px 18px; font-size: 15px; gap: 12px; }
+    .clinical-compare button { top: 6px; left: 6px; font-size: 13px; padding: 5px 10px; }
+    .clinical-compare button:last-child { right: 6px; }
+    .clinical-grip svg { width: 38px; height: 38px; }
+}
